@@ -63,3 +63,7 @@ Or
 1. On the HW-Z7-ZC702 eval board, the "ON" label on SW10 is backwards.  To use the digilent USB JTAG interface, switch 1 of SW10 should be positioned down (toward ethernet) and switch 1 should be up (toward SD slot).  
 
 1. To use chipscope, follow the directions in section 4.2, http://www.xilinx.com/support/documentation/sw_manuals/xilinx14_3/ug873-zynq-ctt.pdf .  
+
+1. For console output on Mac:
+   * I used zterm.
+   * use SLAB_USBtoUART driver  
