@@ -64,6 +64,7 @@ Or
 
 1. To use chipscope, follow the directions in section 4.2, http://www.xilinx.com/support/documentation/sw_manuals/xilinx14_3/ug873-zynq-ctt.pdf .  
 
-1. For console output on Mac:
+1. For linux console output on Mac:
    * I used zterm.
    * use SLAB_USBtoUART driver  
+   * 115k 8n1  
