@@ -13,7 +13,7 @@
 ```
 1. compile  
 ```
-    cd s/git/device_xilinx_kernel/  
+    cd device_xilinx_kernel/  
     make ARCH=arm CROSS_COMPILE=arm-none-linux-gnueabi- xilinx_zynq_portal_defconfig  
     make ARCH=arm CROSS_COMPILE=arm-none-linux-gnueabi-   
     ./scripts/dtc/dtc -I dts -O dtb -o devicetree.dtb arch/arm/boot/dts/zynq-zc702-bridge.dts  
