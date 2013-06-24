@@ -4,8 +4,9 @@
     wget https://sourcery.mentor.com/GNUToolchain/package4571/public/arm-none-linux-gnueabi/arm-2009q1-203-arm-none-linux-gnueabi-i686-pc-linux-gnu.tar.bz2  
     tar xjf arm-2009q1-203-arm-none-linux-gnueabi-i686-pc-linux-gnu.tar.bz2  
 ```
-1. kernel  
+1. kernel and boot.bin image repos   
 ```
+    git clone git@github.com:cambridgehackers/zynq-boot.git
     git clone git@github.com:cambridgehackers/device_xilinx_kernel.git  
     cd device_xilinx_kernel/  
     git checkout remotes/origin/december -b december  
@@ -13,14 +14,14 @@
 1. compile  
 ```
     cd s/git/device_xilinx_kernel/  
-    git status  
     make ARCH=arm CROSS_COMPILE=arm-none-linux-gnueabi- xilinx_zynq_portal_defconfig  
     make ARCH=arm CROSS_COMPILE=arm-none-linux-gnueabi-   
-    ./scripts/dtc/dtc -I dts -O dtb -o foo.dtb arch/arm/boot/dts/zynq-zc702-bridge.dts  
+    ./scripts/dtc/dtc -I dts -O dtb -o devicetree.dtb arch/arm/boot/dts/zynq-zc702-bridge.dts  
+    cp arch/arm/boot/zImage devicetree.dtb ../zynq-boot/imagefiles
+    cd ../zynq-boot
+    make 
 ```
-1. load  
-    cp arch/arm/boot/zImage foo.dtb ~  
-1. Making new ramdisk8M.image.gz (kernel requires that it be zero-padded to exactly 256kb)    
+1. Making new ramdisk8M.image.gz (kernel requires that it be zero-padded to exactly 256kb) (now in zynq-boot Makefile)    
 ```
     find . | cpio -H newc -o | gzip -9 -n | dd of=../imagefile.image.gz bs=256k iflag=fullblock conv=sync   
 ```
@@ -50,7 +51,7 @@ Or
     mount -t debugfs none /sys/kernel/debug/  
     ls -l /sys/kernel/debug/clk/PS_CLK/IOPLL/FPGA1_CLK  
 
-1. u-boot build  
+1. u-boot build (no longer used)  
 ```
    git clone git://git.xilinx.com/u-boot-xlnx.git
    cd u-boot-xlnx
