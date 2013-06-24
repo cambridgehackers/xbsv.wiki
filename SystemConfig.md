@@ -67,5 +67,5 @@ Or
 
 1. For linux console output on Mac:
    * I used zterm.
-   * use SLAB_USBtoUART driver  
+   * for ZC702 board, use SLAB_USBtoUART driver: http://www.silabs.com/Support%20Documents/Software/Mac_OSX_VCP_Driver.zip  
    * 115k 8n1  
