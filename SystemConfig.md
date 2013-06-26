@@ -68,4 +68,11 @@ Or
 1. For linux console output on Mac:
    * I used zterm.
    * for ZC702 board, use SLAB_USBtoUART driver: http://www.silabs.com/Support%20Documents/Software/Mac_OSX_VCP_Driver.zip  
-   * 115k 8n1  
+   * 115k 8n1 
+1. Sample adb commands:
+```
+    adb connect 172.17.1.167
+    adb ls /mnt/sdcard
+    adb push bootnew.bin /mnt/sdcard
+    adb shell    
+``` 
