@@ -80,3 +80,11 @@ Or
 1. Building android:
     * https://github.com/cambridgehackers/zynq-android4/wiki/ZynqAndroid4.1
     * https://gitorious.org/cambridge/pages/SysrootBuild
+1. Compiling xbsv/gralloc library:
+```
+    cd /scratch/jca/an/
+    source ./build/envsetup.sh; lunch zedboard-userdebug
+    cd /scratch/jca/git/xbsv/gralloc/
+    TOP=/scratch/jca/an mm  
+```
+   * NOTE: the xilinx GLIBCXX libraries conflict with the gcc system libraries used by the GCC cross compiler (xilinx versions are bad).  Because of this, the xilinx 'source xxxx' lines cannot be executed prior to compiling android   
