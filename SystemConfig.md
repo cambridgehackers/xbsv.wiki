@@ -78,8 +78,11 @@ Or
     adb logcat       
 ```
 1. Building android:
-    * https://github.com/cambridgehackers/zynq-android4/wiki/ZynqAndroid4.1
-    * https://gitorious.org/cambridge/pages/SysrootBuild
+   * https://github.com/cambridgehackers/zynq-android4/wiki/ZynqAndroid4.1
+   * https://gitorious.org/cambridge/pages/SysrootBuild
+1. Getting familiar with Android source tree:
+   * http://www.netmite.com/android/mydroid/development/pdk/docs/intro_source_code.html
+   * http://stackoverflow.com/questions/9046572/how-to-understand-the-directory-structure-of-android-root-tree
 1. Compiling xbsv/gralloc library:
 ```
     cd /scratch/jca/an/
