@@ -76,7 +76,7 @@ Or
     adb push bootnew.bin /mnt/sdcard
     adb shell 
     adb logcat       
-``` 
+```
 1. Building android:
     * https://github.com/cambridgehackers/zynq-android4/wiki/ZynqAndroid4.1
     * https://gitorious.org/cambridge/pages/SysrootBuild
