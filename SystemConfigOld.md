@@ -19,3 +19,15 @@ Or
     gzip hdmidisplay.bit.bin
 ```
 
+1. Debugging clocks  
+    mount -t debugfs none /sys/kernel/debug/  
+    ls -l /sys/kernel/debug/clk/PS_CLK/IOPLL/FPGA1_CLK  
+
+1. u-boot build (no longer used)  
+```
+   git clone git://git.xilinx.com/u-boot-xlnx.git
+   cd u-boot-xlnx
+   make CROSS_COMPILE=arm-none-linux-gnueabi- zynq_zc70x_config
+   make -j CROSS_COMPILE=arm-none-linux-gnueabi- 
+```
+
