@@ -1,3 +1,3 @@
 Welcome to the xbsv wiki!
 
-SystemConfig
+https://github.com/cambridgehackers/xbsv/wiki/SystemConfig
