@@ -56,11 +56,12 @@
    * http://stackoverflow.com/questions/9046572/how-to-understand-the-directory-structure-of-android-root-tree
 1. Compiling xbsv/gralloc library:
 ```
-    cd /scratch/jca/an/
+    cd <android_source_directory>
     source ./build/envsetup.sh; lunch zedboard-userdebug
-    cd /scratch/jca/git/xbsv/gralloc/
+    cd <place_where_you_put_xbsv_repo>/gralloc/
     (I commented out the line "gralloc_dev->hdmiDisplay->hdmiLinesPixels(...)" )
-    TOP=/scratch/jca/an mm  
+    TOP=<android_source_directory> mm  
+    output file is in <android_source_directory>/out/target/product/zedboard/system/lib/hw/gralloc.portal.so
 ```
    * NOTE: the xilinx GLIBCXX libraries conflict with the gcc system libraries used by the GCC cross compiler (xilinx versions are bad).  Because of this, the xilinx 'source xxxx' lines cannot be executed prior to compiling android.  
 1. Verifying hdmi block
