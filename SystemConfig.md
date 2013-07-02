@@ -89,6 +89,19 @@ Or
     cd /scratch/jca/an/
     source ./build/envsetup.sh; lunch zedboard-userdebug
     cd /scratch/jca/git/xbsv/gralloc/
+    (I commented out the line "gralloc_dev->hdmiDisplay->hdmiLinesPixels(...)" )
     TOP=/scratch/jca/an mm  
 ```
-   * NOTE: the xilinx GLIBCXX libraries conflict with the gcc system libraries used by the GCC cross compiler (xilinx versions are bad).  Because of this, the xilinx 'source xxxx' lines cannot be executed prior to compiling android   
+   * NOTE: the xilinx GLIBCXX libraries conflict with the gcc system libraries used by the GCC cross compiler (xilinx versions are bad).  Because of this, the xilinx 'source xxxx' lines cannot be executed prior to compiling android.  
+1. Verifying hdmi block
+```
+    Attach hdmi display to board and power on.  (initialization of display done once-only, when fpga loaded)
+    (at this point, you should see the test pattern on the display)
+    Poweron/boot board
+    Follow the sequence above "To load bitfile"
+    stop surfaceflinger
+    chmod a+rw /dev/fpga0
+    start surfaceflinger
+    (at this point, the upper left corner of the display should have the android UI   
+```
+
