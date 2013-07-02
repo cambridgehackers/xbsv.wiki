@@ -75,6 +75,7 @@ Or
     adb ls /mnt/sdcard
     adb push bootnew.bin /mnt/sdcard
     adb shell 
+    adb reboot
     adb logcat       
 ```
 1. Building android:
