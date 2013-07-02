@@ -32,18 +32,6 @@
     cat /sys/devices/amba.0/f8007000.devcfg/prog_done
 ```
 
-1. Debugging clocks  
-    mount -t debugfs none /sys/kernel/debug/  
-    ls -l /sys/kernel/debug/clk/PS_CLK/IOPLL/FPGA1_CLK  
-
-1. u-boot build (no longer used)  
-```
-   git clone git://git.xilinx.com/u-boot-xlnx.git
-   cd u-boot-xlnx
-   make CROSS_COMPILE=arm-none-linux-gnueabi- zynq_zc70x_config
-   make -j CROSS_COMPILE=arm-none-linux-gnueabi- 
-```
-
 1. To install device driver for digilent USB JTAG, follow the instructions at: http://www.george-smart.co.uk/wiki/Xilinx_JTAG_Linux  
 
 1. On the HW-Z7-ZC702 eval board, the "ON" label on SW10 is backwards.  To use the digilent USB JTAG interface, switch 1 of SW10 should be positioned down (toward ethernet) and switch 1 should be up (toward SD slot).  
