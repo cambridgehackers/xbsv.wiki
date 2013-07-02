@@ -1,3 +1,5 @@
+1. Older notes moved to:
+   * https://github.com/cambridgehackers/xbsv/wiki/SystemConfigOld
 1. toolchain  
     https://sourcery.mentor.com/GNUToolchain/release858  
 ```
