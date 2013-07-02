@@ -71,11 +71,12 @@ Or
    * 115k 8n1 
 1. Sample adb commands:
 ```
-    adb connect 172.17.1.167
+    adb disconnect             (needed if you had a previous 'adb connect' line w/different IP address)
+    adb connect 172.17.1.167   (get the IP address from the 'Got DHCP answer' line in the boot console)
     adb ls /mnt/sdcard
     adb push bootnew.bin /mnt/sdcard
     adb shell 
-    adb reboot
+    adb reboot                 (seems to be a safe way of shutdown/reboot)
     adb logcat       
 ```
 1. Building android:
@@ -104,4 +105,3 @@ Or
     start surfaceflinger
     (at this point, the upper left corner of the display should have the android UI   
 ```
-
