@@ -13,7 +13,7 @@
     cd device_xilinx_kernel/  
     git checkout remotes/origin/december -b december  
 ```
-1. compile  
+1. compile linux kernel    
 ```
     cd device_xilinx_kernel/  
     make ARCH=arm CROSS_COMPILE=arm-none-linux-gnueabi- xilinx_zynq_portal_defconfig  
