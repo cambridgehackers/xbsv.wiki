@@ -31,3 +31,12 @@ Or
    make -j CROSS_COMPILE=arm-none-linux-gnueabi- 
 ```
 
+1. out of date devicetree instructions  
+```
+    cd device_xilinx_kernel/  
+    ./scripts/dtc/dtc -I dts -O dtb -o devicetree.dtb arch/arm/boot/dts/zynq-zc702-bridge.dts  
+    cp arch/arm/boot/zImage devicetree.dtb ../zynq-boot/imagefiles
+    cd ../zynq-boot
+    make 
+```
+
