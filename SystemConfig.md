@@ -65,12 +65,18 @@
    * NOTE: the xilinx GLIBCXX libraries conflict with the gcc system libraries used by the GCC cross compiler (xilinx versions are bad).  Because of this, the xilinx 'source xxxx' lines cannot be executed prior to compiling android.  
 1. Verifying hdmi block
 ```
-    Attach hdmi display to board and power on.  (initialization of display done once-only, when fpga loaded)
-    (at this point, you should see the test pattern on the display)
-    Poweron/boot board
-    Follow the sequence above "To load bitfile"
-    stop surfaceflinger
+    #Attach hdmi display to board and power on.  (initialization of display done once-only, when fpga loaded)
+    #(at this point, you should see the test pattern on the display)
+    #Poweron/boot board
+    #Follow the sequence above "To load bitfile"
+    mknod /dev/xdevcfg c 259 0
     chmod a+rw /dev/fpga0
+    cat /sys/devices/amba.0/f8007000.devcfg/prog_done
+    gzip -cd /mnt/sdcard/hdmidisplay.bit.bin.gz >/dev/xdevcfg
+    cat /sys/devices/amba.0/f8007000.devcfg/prog_done
+    sleep 5
+    stop surfaceflinger
+    sleep 2
     start surfaceflinger
-    (at this point, the upper left corner of the display should have the android UI   
+    #(at this point, the upper left corner of the display should have the android UI   
 ```
