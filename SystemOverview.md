@@ -1,3 +1,5 @@
+## Development Server
+
 ### zynq_boot (boot loader)
 * written in: C
 
@@ -9,4 +11,4 @@
 
 ### zynq_android4 (middleware)
 * written in: C/C++
-* Android without the Java Application Framework and Runtime
+* Android without the Runtime and Java Application Framework
