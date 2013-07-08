@@ -8,7 +8,8 @@
 * written in: C
 * dip switches must be set correctly (read from SDCard)
 * set some HW registers (MMU disabled, caches disabled, DRAM enabled) 
-* configure Zynq ROM, start Linux Kernel
+* configure Zynq ROM, start Linux Kernel (supply Platform #)
+* make ENV menuconfig / make ENV defconfig (.config,  /configs/  /arch/arm/boot/
 * [SDCARD -> FAT] /boot.bin
 
 ### device_xilinx_kernel (linux kernel)
