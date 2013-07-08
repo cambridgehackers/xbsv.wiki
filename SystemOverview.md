@@ -1,5 +1,3 @@
-## System Components
-
 ### zynq_boot (boot loader)
 * written in: C
 
