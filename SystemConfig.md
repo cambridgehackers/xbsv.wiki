@@ -16,23 +16,23 @@
 ```
 1. Make boot.bin file
    * https://github.com/cambridgehackers/zynq-boot
-1. Make an SD card
+1. Format SD card, if needed
 ```
-1. Download http://xbsv.googlecode.com/files/sdcard-130611.tar.bz
-2. tar -jxvf sdcard-130611.tar.bz
-3. Assuming the card shows up as /dev/sdc:
+1. Assuming the card shows up as /dev/sdc:
    sudo umount /dev/sdc
    sudo umount /dev/sdc1
    sudo mkdosfs -I -n zynq /dev/sdc
 It does not seem to boot from cards with a partition table.
-4. Unplug the card and plug it back in
-5. Copy files
-   cd sdcard-130611
-   cp system.img /media/zynq
-   cp empty.img /media/zynq/userdata.img
-6. Copy boot.bin you made from zynq_boot
-7. sync
-   sudo umount /dev/sdc    
+2. Unplug the card and plug it back in
+```
+1. Make an SD card
+```
+1. Copy android files
+   wget http://xbsv.googlecode.com/files/sdcard-130708.tgz
+   tar -xvf sdcard-130708.tgz
+   cp sdcard-130708/*.img /media/zynq
+2. Copy boot.bin you made from zynq_boot
+3. Unmount card   
 ```
 1. To load bitfile for FPGA from linux
 ```
