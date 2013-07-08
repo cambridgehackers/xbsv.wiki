@@ -7,7 +7,8 @@
 ### zynq_boot (boot loader)
 * written in: C
 * dip switches must be set correctly (read from SDCard)
-* set some HW registers, configure Zynq ROM, start Linux Kernel
+* set some HW registers (MMU disabled, caches disabled, DRAM enabled) 
+* configure Zynq ROM, start Linux Kernel
 * [SDCARD -> FAT] /boot.bin
 
 ### device_xilinx_kernel (linux kernel)
