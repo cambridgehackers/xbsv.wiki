@@ -1,4 +1,4 @@
-## Development Server
+## Directories on the Dev Server
 
 ### zynq_boot (boot loader)
 * written in: C
