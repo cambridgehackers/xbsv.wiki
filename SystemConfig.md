@@ -32,6 +32,7 @@ It does not seem to boot from cards with a partition table.
    tar -xvf sdcard-130708.tgz
    cp sdcard-130708/*.img /media/zynq
 2. Copy boot.bin you made from zynq_boot
+   cp ~/zynq_boot/boot.bin /media/zynq
 3. Unmount card   
 ```
 1. To load bitfile for FPGA from linux
