@@ -1,7 +1,14 @@
-## Directories on the Dev Server
+### Tools for Compiling on the Dev Server
+* Xilinx Tools
+* Android Build Scripts
+* Java
+* GNU Tools
 
 ### zynq_boot (boot loader)
 * written in: C
+* dip switches must be set correctly (read from SDCard)
+* set some HW registers, configure Zynq ROM, start Linux Kernel
+* [SDCARD -> FAT] /boot.bin
 
 ### device_xilinx_kernel (linux kernel)
 * written in: C
