@@ -12,9 +12,10 @@
     cd device_xilinx_kernel/  
     make ARCH=arm CROSS_COMPILE=arm-none-linux-gnueabi- xilinx_zynq_portal_defconfig  
     make ARCH=arm CROSS_COMPILE=arm-none-linux-gnueabi-   
-     cp arch/arm/boot/zImage ../zynq-boot/imagefiles/zImage    
+    cp arch/arm/boot/zImage ../zynq-boot/imagefiles/zImage    
 ```
-
+1. Make boot.bin file
+   * https://github.com/cambridgehackers/zynq-boot
 1. To load bitfile for FPGA from linux
 ```
     mknod /dev/xdevcfg c 259 0
