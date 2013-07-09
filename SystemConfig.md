@@ -17,6 +17,7 @@
 1. Make boot.bin file
    * https://github.com/cambridgehackers/zynq-boot
 1. Format SD card, if needed
+   * The ROM bootloader seems to handle partitioned SD cards fine, but the initial mount scripts in zynq-boot require that the SD card have no partitions (mount hangs).
 ```
 1. Assuming the card shows up as /dev/sdc:
    sudo umount /dev/sdc
