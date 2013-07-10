@@ -29,12 +29,17 @@ It does not seem to boot from cards with a partition table.
 1. Make an SD card
 ```
 1. Copy android files
-   wget http://xbsv.googlecode.com/files/sdcard-130708.tgz
-   tar -xvf sdcard-130708.tgz
-   cp sdcard-130708/*.img /media/zynq
+   wget http://xbsv.googlecode.com/files/sdcard-130710.tgz
+   tar -xvf sdcard-130710.tgz
+   cp sdcard-130710/* /media/zynq
 2. Copy boot.bin you made from zynq_boot
    cp ~/zynq_boot/boot.bin /media/zynq
-3. Unmount card   
+3. You should now have the following files on the sdcard
+   * boot.bin (contains fsbl.elf, zImage, initramfs)
+   * system.img (mounted as /system at boot time)
+   * userdata.img (mounted as /data at boot time)
+   * gralloc.portal.so (this is symbolically linked to from /system/lib/hw/gralloc.default.so)
+4. Unmount card   
 ```
 1. To load bitfile for FPGA from linux
 ```
