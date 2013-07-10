@@ -99,6 +99,7 @@ It does not seem to boot from cards with a partition table.
     gzip -cd /mnt/sdcard/hdmidisplay.bit.bin.gz >/dev/xdevcfg
     cat /sys/devices/amba.0/f8007000.devcfg/prog_done
     stop surfaceflinger
+
     sleep 5
     sleep 2
     start surfaceflinger
