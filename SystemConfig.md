@@ -98,8 +98,8 @@ It does not seem to boot from cards with a partition table.
     cat /sys/devices/amba.0/f8007000.devcfg/prog_done
     gzip -cd /mnt/sdcard/hdmidisplay.bit.bin.gz >/dev/xdevcfg
     cat /sys/devices/amba.0/f8007000.devcfg/prog_done
-    sleep 5
     stop surfaceflinger
+    sleep 5
     sleep 2
     start surfaceflinger
     #(at this point, the upper left corner of the display should have the android UI   
