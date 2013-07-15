@@ -105,3 +105,9 @@ It does not seem to boot from cards with a partition table.
     start surfaceflinger
     #(at this point, the upper left corner of the display should have the android UI   
 ```
+1. setting screen resolution
+```
+    setprop rw.screencode 2
+    # this is default for 720 x 480
+    getprop   
+```
