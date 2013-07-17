@@ -1,9 +1,9 @@
 These are old notes migrated from: https://github.com/cambridgehackers/xbsv/wiki/SystemConfig    
 
 1. Reversing the bytes in a file (to get vivado tools to put out same byte order as 'promgen -b'):
-````
+```
     xxd orig.bin | sed -e "s/  .*//" -e "s/ \(..\)\(..\) \(..\)\(..\)/ \4\3 \2\1/g" | xxd -r >xx.jk    
-````
+```
 1. toolchain  
     https://sourcery.mentor.com/GNUToolchain/release858  
 ```
