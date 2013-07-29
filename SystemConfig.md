@@ -82,7 +82,6 @@ It does not seem to boot from cards with a partition table.
     cd <android_source_directory>
     source ./build/envsetup.sh; lunch zedboard-userdebug
     cd <place_where_you_put_xbsv_repo>/gralloc/
-    (I commented out the line "gralloc_dev->hdmiDisplay->hdmiLinesPixels(...)" )
     TOP=<android_source_directory> mm  
     output file is in <android_source_directory>/out/target/product/zedboard/system/lib/hw/gralloc.portal.so
 ```
