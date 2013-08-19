@@ -55,10 +55,13 @@ It does not seem to boot from cards with a partition table.
 
 1. To use chipscope, follow the directions in section 4.2, http://www.xilinx.com/support/documentation/sw_manuals/xilinx14_3/ug873-zynq-ctt.pdf .  
 
-1. For linux console output on Mac for ZC702:
-   * I used zterm.
-   * for ZC702 board, use SLAB_USBtoUART driver: http://www.silabs.com/Support%20Documents/Software/Mac_OSX_VCP_Driver.zip  
-   * 115k 8n1 
+1. For linux console output on Mac:
+   * for ZC702:
+      * I used zterm.
+      * for ZC702 board, use SLAB_USBtoUART driver: http://www.silabs.com/Support%20Documents/Software/Mac_OSX_VCP_Driver.zip  
+      * 115k 8n1
+   * For Zedboard:
+      * MAC already handles USB CDC/ACM device, so just use Zterm (at 115k 8n1). 
 1. For console output on Mac for Zedboard, this might be useful:
    * http://www.cypress.com/?id=4&rID=67834
 1. Sample adb commands:
