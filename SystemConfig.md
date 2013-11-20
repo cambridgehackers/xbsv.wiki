@@ -44,9 +44,9 @@ It does not seem to boot from cards with a partition table.
 1. To load bitfile for FPGA from linux
 ```
     mknod /dev/xdevcfg c 259 0
-    cat /sys/devices/amba.0/f8007000.devcfg/prog_done
+    cat /sys/devices/amba.2/f8007000.devcfg/prog_done
     gzip -cd hdmidisplay.bit.bin.gz >/dev/xdevcfg
-    cat /sys/devices/amba.0/f8007000.devcfg/prog_done
+    cat /sys/devices/amba.2/f8007000.devcfg/prog_done
 ```
 
 1. To install device driver for digilent USB JTAG, follow the instructions at: http://www.george-smart.co.uk/wiki/Xilinx_JTAG_Linux  
@@ -97,9 +97,9 @@ It does not seem to boot from cards with a partition table.
     #Follow the sequence above "To load bitfile"
     mknod /dev/xdevcfg c 259 0
     chmod a+rw /dev/fpga0
-    cat /sys/devices/amba.0/f8007000.devcfg/prog_done
+    cat /sys/devices/amba.2/f8007000.devcfg/prog_done
     gzip -cd /mnt/sdcard/hdmidisplay.bit.bin.gz >/dev/xdevcfg
-    cat /sys/devices/amba.0/f8007000.devcfg/prog_done
+    cat /sys/devices/amba.2/f8007000.devcfg/prog_done
     stop surfaceflinger
 
     sleep 5
