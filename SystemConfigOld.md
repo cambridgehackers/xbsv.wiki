@@ -32,7 +32,7 @@ Or
 
 1. Debugging clocks  
     mount -t debugfs none /sys/kernel/debug/  
-    ls -l /sys/kernel/debug/clk/PS_CLK/IOPLL/FPGA1_CLK  
+    ls -l /sys/kernel/debug/clk/ps_clk/iopll/FPGA1_CLK  
 
 1. u-boot build (no longer used)  
 ```
