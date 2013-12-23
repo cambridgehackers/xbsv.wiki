@@ -1,5 +1,13 @@
 1. Older notes moved to:
    * https://github.com/cambridgehackers/xbsv/wiki/SystemConfigOld
+
+1. toolchain  
+    https://sourcery.mentor.com/GNUToolchain/release858  
+```
+    wget https://sourcery.mentor.com/GNUToolchain/package4571/public/arm-none-linux-gnueabi/arm-2009q1-203-arm-none-linux-gnueabi-i686-pc-linux-gnu.tar.bz2  
+    tar xjf arm-2009q1-203-arm-none-linux-gnueabi-i686-pc-linux-gnu.tar.bz2  
+```
+
 1. kernel and boot.bin image repos   
 ```
     git clone git@github.com:cambridgehackers/zynq-boot.git
