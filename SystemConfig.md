@@ -131,7 +131,7 @@ It does not seem to boot from cards with a partition table.
       *  gdbserver :5039 ./testimagecapture
    * On host:
       *  adb forward tcp:5039 tcp:5039
-      *   ~/s/an/prebuilt/linux-x86/toolchain/arm-eabi-4.4.3/bin/arm-eabi-gdb  ~/s/an/out/target/product/zedboard/obj/EXECUTABLES/testimagecapture_intermediates/LINKED/testimagecapture  
+      *   ~jca/s/an/prebuilt/linux-x86/toolchain/arm-eabi-4.4.3/bin/arm-eabi-gdb  ~jca/s/an/out/target/product/zedboard/obj/EXECUTABLES/testimagecapture_intermediates/LINKED/testimagecapture  
     At host gdb prompt: 
 
 ```
