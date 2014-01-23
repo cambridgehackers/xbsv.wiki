@@ -138,4 +138,5 @@ It does not seem to boot from cards with a partition table.
         set solib-search-path /home/jca/s/an/out/target/product/zedboard/symbols/system/lib
         target remote :5039
         c
+```
 
