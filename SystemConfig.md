@@ -132,11 +132,12 @@ It does not seem to boot from cards with a partition table.
    * On host:
       *  adb forward tcp:5039 tcp:5039
       *   ~/s/an/prebuilt/linux-x86/toolchain/arm-eabi-4.4.3/bin/arm-eabi-gdb  ~/s/an/out/target/product/zedboard/obj/EXECUTABLES/testimagecapture_intermediates/LINKED/testimagecapture  
-    At host gdb prompt:
+    At host gdb prompt: 
+
 ```
-        set solib-absolute-prefix /home/jca/s/an/out/target/product/zedboard/symbols 
-        set solib-search-path /home/jca/s/an/out/target/product/zedboard/symbols/system/lib 
-        target remote :5039 
-        c 
+        set solib-absolute-prefix /home/jca/s/an/out/target/product/zedboard/symbols  
+        set solib-search-path /home/jca/s/an/out/target/product/zedboard/symbols/system/lib  
+        target remote :5039  
+        c  
 ```
 
