@@ -67,7 +67,7 @@
       * for ZC702 board, use SLAB_USBtoUART driver: http://www.silabs.com/Support%20Documents/Software/Mac_OSX_VCP_Driver.zip  
       * 115k 8n1
    * For Zedboard:
-      * MAC already handles USB CDC/ACM device, so just use Zterm (at 115k 8n1). 
+      * Use xbsv/consolable/consolable as console. 
 1. For console output on Mac for Zedboard, this might be useful:
    * http://www.cypress.com/?id=4&rID=67834
 1. Sample adb commands:
