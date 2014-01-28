@@ -20,25 +20,18 @@
     cd device_xilinx_kernel/  
     git checkout remotes/origin/december -b december  
 ```
-1. compile linux kernel    
+1. compile linux kernel      
 ```
     cd device_xilinx_kernel/  
     make ARCH=arm CROSS_COMPILE=arm-none-linux-gnueabi- xilinx_zynq_portal_defconfig  
     make ARCH=arm CROSS_COMPILE=arm-none-linux-gnueabi-   
     cp arch/arm/boot/zImage ../zynq-boot/imagefiles/zImage    
-```
+```   
 1. Make boot.bin file
    * https://github.com/cambridgehackers/zynq-boot
 1. Format SD card, if needed
-   * The ROM bootloader seems to handle partitioned SD cards fine, but the initial mount scripts in zynq-boot require that the SD card have no partitions (mount hangs).
-```
-1. Assuming the card shows up as /dev/sdc:
-   sudo umount /dev/sdc
-   sudo umount /dev/sdc1
-   sudo mkdosfs -I -n zynq /dev/sdc
-It does not seem to boot from cards with a partition table.
-2. Unplug the card and plug it back in
-```
+   * SD card must be partitioned.  boot.bin and linux filesystem images must be present on partition 1 (first partition).   
+
 1. Make an SD card
 ```
 1. Copy android files
