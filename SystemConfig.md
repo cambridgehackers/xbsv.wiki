@@ -2,7 +2,7 @@
    * https://github.com/cambridgehackers/xbsv/wiki/SystemConfigOld
 
 1. toolchain  
-    https://sourcery.mentor.com/GNUToolchain/release858  
+   * https://sourcery.mentor.com/GNUToolchain/release858  
 ```
     wget https://sourcery.mentor.com/GNUToolchain/package4571/public/arm-none-linux-gnueabi/arm-2009q1-203-arm-none-linux-gnueabi-i686-pc-linux-gnu.tar.bz2  
     tar xjf arm-2009q1-203-arm-none-linux-gnueabi-i686-pc-linux-gnu.tar.bz2  
@@ -10,8 +10,15 @@
 
 ```
     Source is at:
-     wget https://sourcery.mentor.com/GNUToolchain/package4571/public/arm-none-linux-gnueabi/arm-2009q1-203-arm-none-linux-gnueabi.src.tar.bz2
+     wget https://sourcery.mentor.com/GNUToolchain/package4571/public/arm-none-linux-gnueabi/arm-2009q1-203-arm-none-linux-gnueabi.src.tar.bz2   
 ```
+
+1. Ubuntu 12.04 packages   
+```
+sudo apt-get install python-ply   
+sudo apt-get install libgmp3c2   
+```
+
 
 1. kernel and boot.bin image repos   
 ```
