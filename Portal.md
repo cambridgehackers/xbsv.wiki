@@ -86,7 +86,7 @@ in the examples directory, see echo.  The file Echo.bsv defines the hardware, an
 
 Echo.bsv defines the actions (called Requests) that software can use to cause the hardware to act, and defines the notifications (called Indications) that the hardware can use to signal the software.
 
-`interface EchoIndication;
+```interface EchoIndication;
 	method Action heard(Bit#(32) v);
 	method Action heard2(Bit#(16) a, Bit#(16) b);
 endinterface
@@ -94,23 +94,23 @@ interface EchoRequest;
    method Action say(Bit#(32) v);
    method Action say2(Bit#(16) a, Bit#(16) b);
    method Action setLeds(Bit#(8) v);
-endinterface
+endinterface```
 
-`Swallow.bsv defines another group of actions:`
+Swallow.bsv defines another group of actions:
 
-`interface Swallow;
+```interface Swallow;
    method Action swallow(Bit#(32) v);
-endinterface
+endinterface```
 
 Software can start the hardware working via say, say2, setLeds, and swallow. Hardware signals back to software with heard and heard2.  In the case of this example, say and say2 merely echo their arguments back to software. setLeds blinks the zedboard lights, and swallow throws away its argument.
 
 The definitions in the bsv file are used by the xbsv infrastructure ( a python program)  to automatically create corresponding c++ interfaces.
 
-`../../genxpsprojfrombsv -Bbluesim -p bluesim -x mkBsimTop \
+```../../genxpsprojfrombsv -Bbluesim -p bluesim -x mkBsimTop \
      -s2h Swallow  -s2h EchoRequest \
      -h2s EchoIndication \
      -s testecho.cpp \
-     -t ../../bsv/BsimTop.bsv  Echo.bsv Swallow.bsv Top.bsv`
+     -t ../../bsv/BsimTop.bsv  Echo.bsv Swallow.bsv Top.bsv```
 
 The tools have to be told which interface records should be used for Software to Hardware messages and which should be used for Hardware to Software messages. These interfaces are given on the command line for genxpprojfrombsv
 
