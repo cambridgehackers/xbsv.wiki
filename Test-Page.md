@@ -1,3 +1,3 @@
 Foo
 
-[Home]
+[[Home]]
