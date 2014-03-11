@@ -5,5 +5,6 @@ https://github.com/cambridgehackers/xbsv/wiki/SystemConfig
 
 Here is a top level description of the Portal scheme
 
-[foo [https://raw.github.com/cambridgehackers/xbsv/master/doc/portal.md]]
+[https://raw.github.com/cambridgehackers/xbsv/master/doc/portal.md](Presentation text)
+
 
