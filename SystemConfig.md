@@ -126,7 +126,7 @@ sudo apt-get install libgmp3c2
     # this is default for 720 x 480
     getprop   
 ```
-1. debugging with gdb
+1. debugging with gdb (when doing full android build)
    * On target:
       *  gdbserver :5039 ./testimagecapture
    * On host:
@@ -139,4 +139,22 @@ sudo apt-get install libgmp3c2
         set solib-search-path /home/jca/s/an/out/target/product/zedboard/symbols/system/lib  
         target remote :5039  
         c  
+``` 
+
+1. debugging with gdb (when using ndk-build)
+   * When building, specify NDK-DEBUG=1
+   * On host:   
+```   
+       adb forward tcp:5039 tcp:5039   
+       adb push examples/echo/zedboard/mkTop.bit.bin.gz /mnt/sdcard   
+       adb push examples/echo/zedboard/libs/armeabi/android_exe /mnt/sdcard   
+       adb shell gdbserver :5039 /mnt/sdcard/android_exe &   
+```   
+   * On host:
+       `ndk-which gdb` examples/echo/zedboard/libs/armeabi/android_exe   
+   * At host gdb prompt:   
+``` 
+         set solib-search-path examples/echo/zedboard/obj/local/armeabi/   
+         target remote :5039   
+         c   
 ```
