@@ -151,7 +151,9 @@ sudo apt-get install libgmp3c2
        adb shell gdbserver :5039 /mnt/sdcard/android_exe &   
 ```   
    * On host:
-       `ndk-which gdb` examples/echo/zedboard/libs/armeabi/android_exe   
+```   
+       `ndk-which gdb` examples/echo/zedboard/libs/armeabi/android_exe  
+```    
    * At host gdb prompt:   
 ``` 
          set solib-search-path examples/echo/zedboard/obj/local/armeabi/   
