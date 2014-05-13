@@ -25,7 +25,7 @@ sudo apt-get install libgmp3c2
     git clone git@github.com:cambridgehackers/zynq-boot.git
     git clone git@github.com:cambridgehackers/device_xilinx_kernel.git  
     cd device_xilinx_kernel/  
-    git checkout remotes/origin/december -b december  
+    git checkout remotes/origin/xilinx-v14.6.02-qrc1 -b xilinx-v14.6.02-qrc1  
 ```
 1. compile linux kernel      
 ```
