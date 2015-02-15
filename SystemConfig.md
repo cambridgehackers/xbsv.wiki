@@ -13,6 +13,12 @@
      wget https://sourcery.mentor.com/GNUToolchain/package4571/public/arm-none-linux-gnueabi/arm-2009q1-203-arm-none-linux-gnueabi.src.tar.bz2   
 ```
 
+1. If having problems running arm-2009q1:
+```
+sudo apt-get install --reinstall libc6-i386
+sudo apt-get install libgl1-mesa-glx:i386 lsb-core
+```
+
 1. Ubuntu 12.04 packages   
 ```
 sudo apt-get install python-ply   
